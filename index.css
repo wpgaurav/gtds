@@ -1,0 +1,29 @@
+/*
+ * gtds — gauravtiwari.org design system
+ * Single-file entrypoint. Import order matches load order on gauravtiwari.org.
+ */
+
+/* Core: tokens, base reset, dark mode */
+@import "./core/critical.css";
+@import "./core/globals.css";
+@import "./core/dark-mode.css";
+
+/* Options: typography, buttons, header, menus, utilities, effects */
+@import "./options/typography.css";
+@import "./options/buttons.css";
+@import "./options/header.css";
+@import "./options/menus.css";
+@import "./options/utilities.css";
+@import "./options/effects.css";
+
+/* Drop-ins: optional components */
+@import "./dropins/search-box.css";
+@import "./dropins/share.css";
+@import "./dropins/lead-capture.css";
+
+/* Page blocks: section-level compositions */
+@import "./page-blocks/pb-1.css";
+@import "./page-blocks/pb-2.css";
+@import "./page-blocks/pb-50.css";
+@import "./page-blocks/pb-93.css";
+@import "./page-blocks/pb-123.css";

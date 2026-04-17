@@ -1,0 +1,42 @@
+.md-lead-capture {
+  position: relative;
+}
+.md-lead-capture-newsletter {
+  display: flex;
+  align-items: center;
+  gap: 0.9375rem;
+  margin-block-end: 0.9375rem;
+}
+.md-lead-capture-newsletter label {
+  margin-block-end: 0;
+  font-weight: normal;
+  font-size: var(--fs-s, 0.875em);
+  cursor: pointer;
+}
+.md-lead-capture-newsletter input[type="checkbox"] {
+  flex-shrink: 0;
+}
+.md-lead-capture-success {
+  text-align: center;
+}
+.md-lead-capture-success-msg {
+  display: inline-block;
+  background: color-mix(in srgb, var(--color-accent, #16a34a) 12%, transparent);
+  color: var(--color-text);
+  border: 1px solid
+    color-mix(in srgb, var(--color-accent, #16a34a) 30%, transparent);
+  border-radius: var(--radius-m, 8px);
+  padding: 0.9375rem 1.8125rem;
+  font-weight: 500;
+}
+.md-lead-capture-spam-note {
+  font-size: var(--fs-s, 0.875em);
+  color: var(--color-text-sec, #6b7280);
+  margin-block-start: 0.9375rem;
+}
+.md-lead-capture-error {
+  color: var(--color-error, #dc2626);
+  font-size: var(--fs-s, 0.875em);
+  margin-block-start: 0.9375rem;
+}
+/*# sourceURL=md-dropin-lead-capture-inline-css */
