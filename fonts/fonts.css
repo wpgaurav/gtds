@@ -1,0 +1,35 @@
+/*
+ * Font-face declarations
+ *
+ * FinlandikaPro (body) and md-icon (iconfont) ship with this repo.
+ * GTReallySans (display) is a commercial font from Grilli Type and is NOT
+ * bundled — bring your own licensed copy and drop it at the expected path,
+ * or swap the declaration for a different display face.
+ */
+
+/* Body — variable font, weights 100–900 */
+@font-face {
+  font-family: "FinlandikaPro";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("./FinlandicaTextVF-latin.woff2") format("woff2");
+}
+
+/* Display — NOT BUNDLED. Commercial license required (Grilli Type). */
+@font-face {
+  font-family: "GTReallySans";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url("./ReallySansLarge-Black.woff2") format("woff2");
+}
+
+/* Iconfont — from Marketers Delight */
+@font-face {
+  font-family: md-icon;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./md-icon.woff2") format("woff2");
+}

@@ -3,6 +3,9 @@
  * Single-file entrypoint. Import order matches load order on gauravtiwari.org.
  */
 
+/* Fonts: @font-face declarations */
+@import "./fonts/fonts.css";
+
 /* Core: tokens, base reset, dark mode */
 @import "./core/critical.css";
 @import "./core/globals.css";

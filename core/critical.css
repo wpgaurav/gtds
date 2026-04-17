@@ -94,14 +94,6 @@
   outline-offset: 2px;
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-accent), transparent 75%);
 }
-@font-face {
-  font-family: md-icon;
-  font-display: swap;
-  src: url("https://r2.gauravtiwari.org/wp-content/themes/md-local/md.woff2?v=1775316305")
-    format("woff2");
-  font-style: normal;
-  font-weight: 400;
-}
 body {
   background-color: var(--color-bg);
   color: var(--color-text);

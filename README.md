@@ -41,7 +41,28 @@ core/         Tokens, reset, dark mode
 options/      Typography, buttons, header, menus, utilities, effects
 dropins/      Search box, share, lead capture
 page-blocks/  Section-level compositions (testimonials, features, etc.)
+fonts/        @font-face declarations + bundled woff2 files
+graphics/     Logo, brand icons, portraits
 ```
+
+## Fonts
+
+`fonts/fonts.css` declares three families:
+
+| Family          | Role    | Bundled | License                      |
+| --------------- | ------- | ------- | ---------------------------- |
+| FinlandikaPro   | Body    | ✅ yes  | MIT (with this repo)         |
+| md-icon         | Icons   | ✅ yes  | MIT (with this repo)         |
+| GTReallySans    | Display | ❌ no   | Commercial (Grilli Type)     |
+
+GTReallySans is not redistributed. Either license it from Grilli Type and drop
+`ReallySansLarge-Black.woff2` into `fonts/`, or swap the `@font-face` for any
+display face you prefer.
+
+## Graphics
+
+Logo, brand icons, and portraits live under `graphics/`. Everything there is
+MIT-licensed along with the rest of the repo.
 
 ### Tokens
 

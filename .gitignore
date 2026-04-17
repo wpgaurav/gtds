@@ -1,3 +1,7 @@
 .DS_Store
 node_modules/
 .claude/
+
+# Commercial font — not redistributable
+fonts/ReallySansLarge-Black.woff2
+
