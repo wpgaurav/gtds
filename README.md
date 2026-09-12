@@ -1,5 +1,7 @@
 # gtds
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/gauravtiwari)
+
 The design system powering [gauravtiwari.org](https://gauravtiwari.org).
 
 Plain CSS. No build step. No framework. Tokens, components, and page-block
@@ -87,6 +89,16 @@ runs on Marketers Delight; `md-` prefixes come from that theme.
 
 One minor source typo was fixed during extraction
 (`scroll- smooth` → `scroll-behavior: smooth` in `page-blocks/pb-123.css`).
+
+## Support This Project
+
+The tokens, components and page-block styles behind gauravtiwari.org are here as plain CSS, with dark mode included and no build step or framework to set up. I extracted them from the live site's inline style blocks and released them under the MIT license.
+
+If you pulled the gtds tokens into your own project instead of building spacing and type scales from scratch, you can buy me a coffee.
+
+<a href="https://buymeacoffee.com/gauravtiwari"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="50"></a>
+
+Starring the repo helps as well, and when a component or token breaks in your setup, an issue that names the file and the browser tells me where to look.
 
 ## License
 
